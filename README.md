@@ -3,6 +3,10 @@
 ### read The data create The data frame program_2.py
 ### Progam_4.py
 ### Pyspark create the new columns for the first name and last name from email and also create The full name program_5.py
+### Program - 6:
+    Find Employees Earning More Than Their Manager
+### program - 7 
+    Find the names of customers who have placed more than one order and the total amount they have spent in each order.
 ***
 
 **Title:** Data Engineer interview at Publicis Sapient (4.5 YOE) – exact questions asked

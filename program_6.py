@@ -1,7 +1,7 @@
+# Objective to learn the how to apply self join.
 # Find Employees Earning More Than Their Manager
-import os
-from fileinput import hook_encoded
 
+import os
 import findspark
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import  *
@@ -17,7 +17,6 @@ emp_data = [
     ]
 
 spark = SparkSession.builder.master("local[*]").appName("Program_6").getOrCreate()
-
 emp_df=spark.createDataFrame(emp_data)
 emp_df.show()
 emp_join_df=emp_df.alias("emp").join(emp_df.alias('mang'), col("emp.manager_id") ==col("mang.emp_id"), how='left')
