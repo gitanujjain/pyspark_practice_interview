@@ -1,5 +1,5 @@
 # Find the names of customers who have placed more than one order and the total amount they have spent in each order.
-
+# find the name of customer who have not placed any order 
 import os
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import *
@@ -31,6 +31,10 @@ order_df = spark.createDataFrame(orders)
 order_count_df= order_df.groupBy("customer_id").agg(sum('amount').alias("total_amount"), count('order_id').alias("total_order"))
 joined_df=order_count_df.join(cust_df,on= "customer_id",how="left")
 final_df=joined_df.select(col("customer_name"),col("total_order"),col("total_amount")).where(col("total_order")>1).orderBy(col("total_amount"))
+final_df.show()
+
+joined_df=cust_df.join(order_count_df,on= "customer_id",how="left")
+final_df=joined_df.select(col("customer_name")).where(col("total_order").isNull())
 final_df.show()
 spark.stop()
 
