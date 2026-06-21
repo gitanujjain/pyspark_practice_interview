@@ -178,3 +178,12 @@ Sharing this for anyone prepping for a DE role at Publicis Sapient. These are th
 - What are the limitations with Azure Data Factory?
 
 - On volume level — have you faced any challenges? Azure Data Factory has certain limitations, right? It doesn't process beyond a certain record count.
+
+# SQL Problem
+## Linkedin Nishant Kumar
+### Problem- 45:Visa (Medium Level) #SQL Interview Question — Solution: 
+    Identify the top 3 areas with the highest customer density. Customer density = (total number of unique customers in the area / area size). Your output should include the area name and its calculated customer density.
+### Problem - 44: Amazon (Hard Level) #SQL Interview Question — Solution
+    You are given the table with titles of recipes from a cookbook and their page numbers. You are asked to represent how the recipes will be distributed in the book.
+    Produce a table consisting of three columns: left_page_number, left_title and right_title. The k-th row (counting from 0), should contain the number and the title of the page with the number 2×k in the first and second columns respectively, and the title of the page with the number 2×k+1 in the third column.
+    Each page contains at most 1 recipe. If the page does not contain a recipe, the appropriate cell should remain empty (NULL value). Page 0 (the internal side of the front cover) is guaranteed to be empty.

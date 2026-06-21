@@ -1,5 +1,5 @@
 # Find the names of customers who have placed more than one order and the total amount they have spent in each order.
-# find the name of customer who have not placed any order 
+# find the name of customer who have not placed any order
 import os
 from pyspark.sql import SparkSession
 from pyspark.sql.functions import *

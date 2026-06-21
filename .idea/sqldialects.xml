@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/EY_interview_sql.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/sql_problem/problem -44.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/sql_problem/problem_45.sql" dialect="PostgreSQL" />
+  </component>
+</project>
